@@ -11,12 +11,12 @@ Source:
 [`DESCRIPTION`](https://github.com/kjhealy/nycdcm/blob/main/DESCRIPTION)
 
 Healy K (2026). *nycdcm: New York City Digital City Map Elements*. R
-package version 0.0.0.9000, <https://github.com/kjhealy/nycdcm>.
+package version 0.0.0.9000, <https://kjhealy.github.io/nycdcm/>.
 
     @Manual{,
       title = {nycdcm: New York City Digital City Map Elements},
       author = {Kieran Healy},
       year = {2026},
       note = {R package version 0.0.0.9000},
-      url = {https://github.com/kjhealy/nycdcm},
+      url = {https://kjhealy.github.io/nycdcm/},
     }
