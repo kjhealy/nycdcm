@@ -14,7 +14,7 @@ knitr::opts_chunk$set(
 )
 ```
 
-# nycdcm <img src="man/figures/nyc-dcm.png" align="right" width="360">
+# nycdcm <img src="man/figures/nyc-dcm.png" align="right" width="224">
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/kjhealy/nycdcm/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/kjhealy/nycdcm/actions/workflows/R-CMD-check.yaml)

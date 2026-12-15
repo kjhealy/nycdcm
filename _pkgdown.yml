@@ -5,6 +5,10 @@ authors:
 url: https://kjhealy.github.io/nycdcm/
 template:
   bootstrap: 5
+  opengraph:
+    image:
+      src: man/figures/nyc-dcm.png
+      alt: "nycdcm hex logo: a black line map of Manhattan street and waterfront lines inside a purple border."
   bslib:
     base_font: {google: "IBM Plex Sans"}
     heading_font: {google: "IBM Plex Sans"}
