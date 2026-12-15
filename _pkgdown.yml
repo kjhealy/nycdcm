@@ -2,7 +2,7 @@ authors:
   Kieran Healy:
     href: http://kieranhealy.org
 
-url: https://kjhealy.github.io/nycmaps/
+url: https://kjhealy.github.io/nycdcm/
 template:
   bootstrap: 5
   bslib:
